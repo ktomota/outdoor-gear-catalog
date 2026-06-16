@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>製品カタログ - プレミアム・アウトドアギア</title>
+    
+    <script src="https://cdn.c360a.salesforce.com/beacon/c360a/3b237515-e779-4ad6-9c38-9f9e2289b218/scripts/c360a.min.js?wtcp_id=1NDKZ000000kCH14AM"></script>
+    <style>
+        body { font-family: 'Helvetica Neue', Arial, sans-serif; margin: 0; color: #333; background-color: #f5f7f8; }
+        header { background-color: #1a252f; color: white; padding: 20px; text-align: center; }
+        header h1 { margin: 0; font-size: 24px; letter-spacing: 2px; }
+        header nav { margin-top: 10px; }
+        header nav a { color: #ccc; text-decoration: none; margin: 0 15px; font-size: 14px; }
+        
+        .hero { 
+            background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=1600&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            color: white; 
+            padding: 120px 20px; 
+            text-align: center; 
+        }
+        .hero h2 { font-size: 36px; margin: 0; text-shadow: 1px 1px 4px rgba(0,0,0,0.5); }
+        .hero p { font-size: 18px; margin: 20px auto; max-width: 600px; text-shadow: 1px 1px 4px rgba(0,0,0,0.5); }
+        
+        .main-content { max-width: 1000px; margin: 50px auto; padding: 0 20px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 30px; }
+        .product-card { background: white; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.05); overflow: hidden; display: flex; flex-direction: column; }
+        .product-card img { width: 100%; height: 250px; object-fit: cover; } 
+        .product-card-body { padding: 25px; flex-grow: 1; }
+        .product-card-body h3 { margin: 0; font-size: 20px; color: #1a252f; }
+        .product-card-body p { color: #666; font-size: 14px; margin: 15px 0; line-height: 1.6; }
+        .price { font-size: 18px; font-weight: bold; color: #e67e22; margin-bottom: 15px; }
+        footer { background-color: #eef1f2; color: #777; text-align: center; padding: 30px; font-size: 12px; margin-top: 50px; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>OUTDOOR GEAR CATALOG</h1>
+        <nav>
+            <a href="#">NEW ARRIVALS</a>
+            <a href="#">CAMPING</a>
+            <a href="#">SLEEPING</a>
+        </nav>
+    </header>
+
+    <div class="hero">
+        <h2>自然を身近に感じる、特別な夜を。</h2>
+        <p>厳しい環境でも快適性を損なわない、最先端のテクノロジーを詰め込んだニューコレクションが揃いました。</p>
+    </div>
+
+    <div class="main-content">
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1596464716127-f2a82984de30?w=600&auto=format&fit=crop" alt="チタンクッカー"> 
+            <div class="product-card-body">
+                <h3>ウルトラライト チタンクッカーセット</h3>
+                <p>極限まで軽さを追求したソロキャンパーのためのクッカー。優れた熱伝導率と耐久性を両立。</p>
+                <div class="price">¥12,800 (+tax)</div>
+            </div>
+        </div>
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1636900407222-dfd985a6a099?w=600&auto=format&fit=crop" alt="シュラフ"> 
+            <div class="product-card-body">
+                <h3>マウンテン・ダウンシュラフ -10℃</h3>
+                <p>高品質なハイドロフォビックダウンを惜しみなく使用。氷点下の環境でも極上の眠りを約束します。</p>
+                <div class="price">¥45,000 (+tax)</div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2024 OUTDOOR GEAR CATALOG All Rights Reserved.</p>
+        <p><a href="#" style="color: #999;">プライバシーポリシー</a></p>
+    </footer>
+</body>
+</html>
